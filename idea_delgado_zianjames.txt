@@ -1,0 +1,1 @@
+As a sleepy user who struggles to wake up on time, I want AI to automatically adjust my alarm based on my sleep patterns and wake me up at the best moment, so that I can feel less tired and avoid oversleeping.
